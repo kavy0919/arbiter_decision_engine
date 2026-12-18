@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+mlruns/
+models/*.joblib
+models/*.png
+.venv/
+venv/
+.pytest_cache/
+
+mlflow.db
+mlartifacts/
